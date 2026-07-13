@@ -1,31 +1,31 @@
 export const PROFILE = {
   name: "Umar",
-  role: "Freelance Full-Stack Developer",
+  role: "Freelance Frontend Developer",
   tagline:
     "I design and build fast, production-ready web apps - from real-time dashboards to full product platforms.",
   location: "Available for remote work",
-  email: "hello@umar.dev",
+  email: "umarshad121@gmail.com",
 };
 
 export const QUALIFICATIONS = [
   {
-    year: "2024 - Present",
-    title: "Freelance Full-Stack Developer",
+    year: "2026 - Present",
+    title: "Freelance Frontend Developer",
     place: "Self-employed",
     desc: "Building React/Next.js products, real-time systems, and dashboards for clients across healthcare, SaaS, and consumer apps.",
     icon: "briefcase",
   },
   {
-    year: "2023",
-    title: "B.Tech, Computer Science",
-    place: "University",
+    year: "2023-2026",
+    title: "BCA, Computer Science",
+    place: "Veer Bahadur Singh Purvanchal University",
     desc: "Focused on web systems, data structures, and applied software engineering.",
     icon: "graduationCap",
   },
   {
-    year: "2023",
+    year: "2026",
     title: "Certified React Developer",
-    place: "Meta / Coursera",
+    place: "Prodesk IT",
     desc: "Advanced patterns in component architecture, state management, and performance.",
     icon: "award",
   },

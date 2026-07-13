@@ -1,5 +1,6 @@
 import { PROFILE } from "../data";
 import Icon from "./Icon";
+import logo from "./logo.jpeg";
 import TypedLine from "./TypedLine";
 
 export default function Hero({ linkProps }) {
@@ -37,13 +38,9 @@ export default function Hero({ linkProps }) {
       <div className="avatar-wrap">
         <div className="avatar-frame">
           <div className="avatar-inner">
-            <svg width="60%" height="60%" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <circle cx="12" cy="8" r="4" stroke="#00d9ff" strokeWidth="1.4" />
-              <path d="M4 20c0-4 3.6-6.5 8-6.5S20 16 20 20" stroke="#7c5cfc" strokeWidth="1.4" />
-            </svg>
+            <img src={logo} alt={`${PROFILE.name} avatar`} />
           </div>
         </div>
-        <p className="mono avatar-note">// replace avatar-inner with your photo</p>
       </div>
     </header>
   );
